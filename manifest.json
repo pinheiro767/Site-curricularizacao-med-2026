@@ -1,0 +1,10 @@
+{
+  "name": "NeuroGames UNATI",
+  "short_name": "NeuroGames",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#74ffe1",
+  "description": "Site imersivo para curso de Neuroanatomia, gamificação, PWA e curricularização da extensão.",
+  "icons": []
+}

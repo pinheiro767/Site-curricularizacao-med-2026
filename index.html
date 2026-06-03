@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroGames UNATI | Curricularização da Extensão</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <div class="neuro-bg">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <header class="hero glass">
+    <nav class="nav">
+      <div class="logo">
+        <span class="logo-icon">🧠</span>
+        <div>
+          <strong>NeuroGames UNATI</strong>
+          <small>Medicina • Neuroanatomia • Extensão</small>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#curricularizacao">Curricularização</a>
+        <a href="#games">Games</a>
+        <a href="#semanas">Semanas</a>
+        <a href="#entregas">Entregas</a>
+        <button id="installBtn" class="pill hidden">Instalar</button>
+      </div>
+    </nav>
+
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Curso imersivo de 10 semanas</p>
+        <h1>Neuroanatomia em forma de jogos digitais para a UNATI</h1>
+        <p class="lead">
+          Alunos do 1º ano de Medicina transformam conteúdos do Sistema Nervoso em games acessíveis,
+          instaláveis como PWA e aplicados junto à comunidade idosa.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#semanas">Começar jornada</a>
+          <a class="btn ghost" href="#chatbot">Ver chatbot</a>
+        </div>
+      </div>
+
+      <div class="phone-card">
+        <div class="phone-top"></div>
+        <div class="app-preview">
+          <span class="big-emoji">🫧</span>
+          <h2>Bolhas Neuro</h2>
+          <p>Toque na bolha correta:</p>
+          <button>Hipocampo</button>
+          <button>Cerebelo</button>
+          <button>Tálamo</button>
+          <div class="score">Pontuação: 120</div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="curricularizacao" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Por que isso importa?</p>
+        <h2>Curricularização da Extensão no curso de Medicina</h2>
+      </div>
+
+      <div class="impact-grid">
+        <article class="impact-card">
+          <span>🎓</span>
+          <h3>Formação médica ativa</h3>
+          <p>O estudante deixa de apenas estudar Neuroanatomia e passa a traduzir esse conhecimento em recurso educativo para a comunidade.</p>
+        </article>
+        <article class="impact-card">
+          <span>🤝</span>
+          <h3>Integração ensino–comunidade</h3>
+          <p>A UNATI participa como público real de testagem, validação e aprendizagem, fortalecendo a responsabilidade social.</p>
+        </article>
+        <article class="impact-card">
+          <span>🧩</span>
+          <h3>Produto extensionista concreto</h3>
+          <p>Cada grupo entrega jogo funcional, GitHub, PWA instalável, relatório e apresentação final.</p>
+        </article>
+        <article class="impact-card">
+          <span>💡</span>
+          <h3>Inovação com baixo custo</h3>
+          <p>ChatGPT, Canva, HTML, CSS, JavaScript e GitHub permitem criar tecnologia educacional sem depender de laboratório avançado.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="games" class="section soft-panel">
+      <div class="section-head">
+        <p class="eyebrow">Modelos fixos para reduzir ansiedade</p>
+        <h2>Games oficiais do curso</h2>
+        <p>Os jogos já são definidos desde o início. Os alunos aprendem aos poucos: primeiro conteúdo, depois prompt, assets, código, GitHub e PWA.</p>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card word">
+          <span>🔎</span>
+          <h3>Caça-palavras</h3>
+          <p>Para nervos cranianos, meninges, lobos cerebrais e partes do neurônio.</p>
+        </article>
+        <article class="game-card bubble">
+          <span>🫧</span>
+          <h3>Bolhas estilo Shopee</h3>
+          <p>Toques rápidos em respostas corretas com feedback educativo.</p>
+        </article>
+        <article class="game-card cross">
+          <span>✍️</span>
+          <h3>Palavras cruzadas</h3>
+          <p>Pistas simples para revisar funções e estruturas do sistema nervoso.</p>
+        </article>
+        <article class="game-card sudoku">
+          <span>🔢</span>
+          <h3>Sudoku anatômico</h3>
+          <p>Ícones, cores e estruturas substituem números tradicionais.</p>
+        </article>
+        <article class="game-card bingo">
+          <span>🎱</span>
+          <h3>Bingo Neuro</h3>
+          <p>O professor sorteia dicas e os idosos marcam estruturas na cartela.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="semanas" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Novidade desbloqueada a cada encontro</p>
+        <h2>Roteiro imersivo semana a semana</h2>
+      </div>
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <section id="prompt" class="section soft-panel">
+      <div class="section-head">
+        <p class="eyebrow">Prompt-mestre</p>
+        <h2>Comando-base para criar cada game</h2>
+      </div>
+      <div class="prompt-card">
+        <button id="copyPrompt" class="btn primary">Copiar prompt</button>
+        <pre id="promptText">Atue como professor doutor em Neuroanatomia, especialista em gamificação para idosos, designer UX/UI e desenvolvedor PWA.
+
+Crie um jogo digital do tipo [CAÇA-PALAVRAS / BOLHAS / PALAVRAS CRUZADAS / SUDOKU / BINGO] sobre o tema [TEMA DE NEUROANATOMIA].
+
+O jogo deve ser pensado para pessoas idosas da UNATI e para a curricularização da extensão no curso de Medicina.
+
+Requisitos:
+- fonte grande;
+- bordas macias;
+- alto contraste;
+- botões grandes;
+- instruções claras;
+- sem limite obrigatório de tempo;
+- feedback educativo;
+- pontuação visível;
+- tela inicial;
+- tela final;
+- chatbot flutuante com dicas;
+- funcionamento em Android, iPhone e computador;
+- estrutura PWA com index.html, style.css, script.js, manifest.json e sw.js.
+
+Use esta tabela:
+[COLAR TERMO | DICA | EXPLICAÇÃO | APLICAÇÃO CLÍNICA]</pre>
+      </div>
+    </section>
+
+    <section id="entregas" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Avaliação final</p>
+        <h2>Entregas obrigatórias</h2>
+      </div>
+      <div class="deliveries">
+        <div>✅ Game funcional</div>
+        <div>✅ Repositório GitHub</div>
+        <div>✅ PWA instalável</div>
+        <div>✅ Teste com idosos</div>
+        <div>✅ Relatório individual</div>
+        <div>✅ Mostra final</div>
+      </div>
+    </section>
+  </main>
+
+  <button id="chatToggle" class="chat-toggle" aria-label="Abrir chatbot">💬</button>
+
+  <aside id="chatbot" class="chatbot hidden-chat">
+    <div class="chat-header">
+      <div>
+        <strong>NeuroBot</strong>
+        <small>Dicas do curso</small>
+      </div>
+      <button id="closeChat">×</button>
+    </div>
+    <div id="chatMessages" class="chat-messages">
+      <div class="bot msg">Olá! Sou o NeuroBot. Posso dar dicas sobre games, prompts, GitHub, PWA e curricularização da extensão.</div>
+    </div>
+    <div class="quick-questions">
+      <button data-q="Qual game combina com nervos cranianos?">Games</button>
+      <button data-q="Como explicar curricularização?">Extensão</button>
+      <button data-q="O que postar esta semana?">Semana</button>
+      <button data-q="Como subir no GitHub?">GitHub</button>
+    </div>
+    <form id="chatForm">
+      <input id="chatInput" placeholder="Digite uma pergunta..." />
+      <button>Enviar</button>
+    </form>
+  </aside>
+
+  <footer>
+    <p>NeuroGames UNATI • Universidade Estadual de Maringá • Medicina • Neuroanatomia • Extensão</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
